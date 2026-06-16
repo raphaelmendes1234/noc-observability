@@ -1,0 +1,3 @@
+# Dados locais que nao devem ir pro repo
+*.log
+.DS_Store
